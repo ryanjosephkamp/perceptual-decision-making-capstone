@@ -13,7 +13,7 @@ https://youtu.be/LRAP1YHy3g0
 
 Links to Jan Drugowitsch:
 - Lab: https://www.drugowitschlab.org/
-- Google Scholar: https://scholar.google.com/citations?user=fCU×98WAAAAJ
+- Google Scholar: https://scholar.google.com/citations?user=fCUx98wAAAAJ
 - GitHub: https://github.com/DrugowitschLab
 - X: https://x.com/jdrugowitsch
 
