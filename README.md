@@ -1,4 +1,4 @@
-# undergraduate_research_capstone
+# perceptual-decision-making-capstone
 
 UC Undergraduate Research Capstone Code Implementation (Ryan Kamp; Presented: 4/11/25, Last Updated: 6/4/25)
 
